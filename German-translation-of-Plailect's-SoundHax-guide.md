@@ -86,7 +86,7 @@ OTP ist eine **Grundvoraussetzung** um arm9loaderhax zu benutzen.
 - Dein Gerät muss in Decrypt9 booten können
 - Das 2.1.0 ctrtransfer image für dein Gerät und deine Region (Falls dein Gerät aus keiner dieser Regionen kommt, wähl   einfach irgendeine; Scrollt auf der verlinkten Seite auf den Hyperlink, der euerem System entspricht. Diese befinden sich dort [hier!](http://prntscr.com/dsfjpt))
 
-   [New 3DS oder Old 3DS oder 2DS 2.1.0 - EUR - ctrtransfer(https://3ds.guide/2.1.0-ctrtransfere)   
+   [New 3DS oder Old 3DS oder 2DS 2.1.0 - EUR - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfere)   
 
    [New 3DS oder Old 3DS oder 2DS 2.1.0 - JPN - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfere)
 
