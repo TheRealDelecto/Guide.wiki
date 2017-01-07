@@ -243,7 +243,7 @@ Falls du vermutest, dass deine SD Karte beschädigt sein kann, überprüfe deine
 
 2.) Installiere arm9loaderhax wie folgt:
 	- Du solltest auf 2.1.0 sein
-	- Öffne auf dem Gerät den Webbrowser und gehe auf folgende Internetseite: http://dukesrg.github.io/2xrsa.html? arm11.bin
+	- Öffne auf dem Gerät den Webbrowser und gehe auf folgende Internetseite: http://dukesrg.github.io/2xrsa.html?arm11.bin
 	- Drücke den "Select"-Knopf um eine komplette Installation durchzuführen
 	- Der Installationsclient wird nun arm9loaderhax auf deinem Gerät installieren (dies passiert sehr schnell)
 	- Schalte deine Konsole ab, halte den Powerknopf gedrückt falls nötig
