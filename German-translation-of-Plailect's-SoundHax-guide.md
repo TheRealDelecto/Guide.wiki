@@ -3,17 +3,17 @@ Vorwort: Die originale Anleitung wurde von [Plailect](https://github.com/Plailec
 
 **(ACHTUNG: WEDER DIE ERSTELLER DER SOFTWARE, WELCHE IN DIESER ANLEITUNG BENUTZT WIRD, NOCH DER ÜBERSETZER DER ANLEITUNG, ÜBERNIMMT HAFTUNG FÜR JEGLICHE SCHÄDEN, DIE BEI DIESER PROZEDUR ENTSTEHEN KÖNNEN. DIESE ANLEITUNG WURDE VON VIELEN ERFLOGREICH GENUTZT. TROTZDEM BENUTZT IHR DIESE ANLEITUNG AUF EIGENE GEFAHR!)**
 
-(Anmerkung: Jeder Ordner und jede Datei, welche `so` geschrieben wurden, MÜSSEN IMMER ohne ` benannt werden!)
-
 
 # Los Geht's
 
 ## 1 -- Homebrew Launcher (SoundHax)
 
+***
 Der Homebrew Launcher hat viele verschiedene Eintrittspunkte oder Methoden zum Starten.
 
 SoundHax ist mit Versionen 9.0.0 bis 11.2.0 (in den Regionen EUR, JPN, KOR und USA) kompatibel.
 
+***
 **Was du brauchst:**
 - Das [Homebrew Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
 - Die neueste Version von [SoundHax](http://soundhax.com/) (für dein Gerät und deine Region)
