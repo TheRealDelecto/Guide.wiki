@@ -1,3 +1,6 @@
+Vorwort: Die originale Anleitung wurde von [Plailect](https://github.com/Plailect) verfasst. Besucht auch [https://3ds.guide/donations](http://3ds.guide) und lasst ihm eine Spende da, falls das hier hilfreich für euch war!
+
+
 **(ACHTUNG: WEDER DIE ERSTELLER DER SOFTWARE, WELCHE IN DIESER ANLEITUNG BENUTZT WIRD, NOCH DER ÜBERSETZER DER ANLEITUNG, ÜBERNIMMT HAFTUNG FÜR JEGLICHE SCHÄDEN, DIE BEI DIESER PROZEDUR ENTSTEHEN KÖNNEN. DIESE ANLEITUNG WURDE VON VIELEN ERFLOGREICH GENUTZT. TROTZDEM BENUTZT IHR DIESE ANLEITUNG AUF EIGENE GEFAHR!)**
 
 (Anmerkung: Jeder Ordner und jede Datei, welche "so" geschrieben wurden, MÜSSEN IMMER ohne " benannt werden!)
