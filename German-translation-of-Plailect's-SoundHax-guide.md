@@ -67,15 +67,15 @@ Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul je
 
 ## 3 -- 2.1.0 CTRtransfer
 
-
+***
 Falls du bei dem Downgrade mit einem Nintendo 2DS oder New 3DS das WLan ausgeschaltet hattest, kannst du diese wieder aktivieren, indem du den Akku für ein paar Sekunden aus dem Gerät nimmst, bevor du das Gerät wieder startest.
-
-Es kann sein, dass dein Gerät nach dem ctrtransfer installierte Spiele nicht anzeigt. Dies liegt daran, dass die Tickets, bei dem Transfer gelöscht werden. Deswegen solltest du eine Sicherheitskopie deiner Tickets machen! Diese werden am Ende der Anleitung wiederhergestellt.
-
-Momentan ist eine funktionierende Internetverbindung vorrausgesetzt, damit man nach dem 2.1.0 ctrtransfer fortfahren kann.
-
-Formatiere niemals einen 2DS während du auf einer Firmware bist, welche niedriger als Firmware 6.0.0 ist, um einen Brick zu verhindern! Du MUSST zuerst eine NAND Sicherheitskopie wiederherstellen oder via ctrtransfer zurück zur standartmäßigen New 3DS Firmware kommen! Dies gilt auch für jeden New 3DS.
-
+***
+Es kann sein, dass dein Gerät nach dem ctrtransfer installierte Spiele nicht anzeigt. Dies liegt daran, dass die Tickets beim Transfer gelöscht werden. Deswegen solltest du eine Sicherheitskopie deiner Tickets machen! Diese werden am Ende der Anleitung wiederhergestellt.
+***
+Momentan ist eine funktionierende Internetverbindung vorausgesetzt, damit man nach dem 2.1.0 ctrtransfer fortfahren kann.
+***
+Formatiere niemals einen 2DS während du auf einer Firmware bist, welche niedriger als Firmware 6.0.0 ist. Der 2DS hat keinen 3D-Schalter, deshalb kann das Anfangs-Setup nicht durchgeführt werden. Du MUSST zuerst eine NAND Sicherheitskopie wiederherstellen oder via ctrtransfer zurück zur standartmäßigen New 3DS Firmware kommen! Dies gilt auch für jeden New 3DS.
+***
 
 **Übersicht der Schritte:**
 
