@@ -324,7 +324,7 @@ Falls du vermutest, dass deine SD Karte beschädigt sein kann, überprüfe deine
 
 10.) Wähle "CTR NAND"
 
-11.) Wähle "<current directory>"
+11.) Wähle "current directory"
 
 12.) Wähle die "Paste" Option, drücke den "A"-Knopf um dies zu bestätigen
 
