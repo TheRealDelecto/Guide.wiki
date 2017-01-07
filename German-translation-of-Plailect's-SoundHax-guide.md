@@ -65,7 +65,7 @@ Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul je
 7.) Falls der Hack erfolgreich war wirst du in Decrypt9 starten
 
 
-## 3 -- Weiter zum 2.1.0 ctrtransfer
+## 3 -- 2.1.0 CTRtransfer
 
 
 Falls du bei dem Downgrade mit einem Nintendo 2DS oder New 3DS das WLan ausgeschaltet hattest, kannst du diese wieder aktivieren, indem du den Akku für ein paar Sekunden aus dem Gerät nimmst, bevor du das Gerät wieder startest.
@@ -90,11 +90,11 @@ OTP ist eine **Grundvoraussetzung** um arm9loaderhax zu benutzen.
 - Dein Gerät muss in Decrypt9 booten können
 - Das 2.1.0 ctrtransfer image für dein Gerät und deine Region (Falls dein Gerät aus keiner dieser Regionen kommt, wähl   einfach irgendeine; Scrollt auf der verlinkten Seite auf den Hyperlink, der euerem System entspricht. Diese befinden sich dort [hier!](http://prntscr.com/dsfjpt))
 
-   [New 3DS oder Old 3DS oder 2DS 2.1.0 - EUR - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfere) 
+   [New 3DS oder Old 3DS oder 2DS 2.1.0 - EUR - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfer) 
 
-   [New 3DS oder Old 3DS oder 2DS 2.1.0 - JPN - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfere)
+   [New 3DS oder Old 3DS oder 2DS 2.1.0 - JPN - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfer)
 
-   [New 3DS oder Old 3DS oder 2DS 2.1.0 - USA - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfere)
+   [New 3DS oder Old 3DS oder 2DS 2.1.0 - USA - ctrtransfer](https://3ds.guide/2.1.0-ctrtransfer)
 
 
 **Anleitung:**
