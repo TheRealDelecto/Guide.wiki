@@ -41,8 +41,8 @@ SoundHax ist mit Versionen 9.0.0 bis 11.2.0 (in den Regionen EUR, JPN, KOR und U
 ## 2 -- Decrypt9 (Homebrew Launcher) 
 
 
-Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul jeglicher Sorte (3DS Spiel, Flashcard, etc.) im Spieleslot um den Durchgang erfolgreich abschließen zu können. Als momentane provisorische Lösung können Benutzer, welche auf der Firmware Verion 9.2.0 oder niedriger sind und kein Steckmodul besitzen, die Datei Decrypt9WIP.3dsx in den Ordner `3ds` kopieren und ohne jeglichen Hax forfahren.
-
+_Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul jeglicher Sorte (3DS Spiel, Flashcard, etc.) im Spieleslot um den Durchgang erfolgreich abschließen zu können. Als momentane provisorische Lösung können Benutzer, welche auf der Firmware Verion 9.2.0 oder niedriger sind und kein Steckmodul besitzen, die Datei Decrypt9WIP.3dsx in den Ordner `3ds` kopieren und ohne jeglichen Hax forfahren._
+Der Fehler scheint behoben zu sein. Siehe https://redd.it/5mkybt
 
 **Was du brauchst:**
 - Die neueste Version von [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/latest/)
