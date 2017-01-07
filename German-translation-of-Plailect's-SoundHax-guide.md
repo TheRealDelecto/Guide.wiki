@@ -6,6 +6,10 @@ Vorwort: Die originale Anleitung wurde von [Plailect](https://github.com/Plailec
 (Anmerkung: Jeder Ordner und jede Datei, welche `so` geschrieben wurden, MÜSSEN IMMER ohne ` benannt werden!)
 
 
+# Los Geht's
+
+## 1 -- Homebrew Launcher (SoundHax)
+
 Der Homebrew Launcher hat viele verschiedene Eintrittspunkte oder Methoden zum Starten.
 
 SoundHax ist mit Versionen 9.0.0 bis 11.2.0 (in den Regionen EUR, JPN, KOR und USA) kompatibel.
@@ -34,7 +38,7 @@ SoundHax ist mit Versionen 9.0.0 bis 11.2.0 (in den Regionen EUR, JPN, KOR und U
 8.) Die Konsole sollte nun das Homebrew Menü laden (Hinweis: Verschieden Farben und Störungen in den Farben bei dem Start sind normal und schaden den Bildschirmen **NICHT**.)
 
 
-Mit Decrypt9 (Homebrew Launcher) fortfahren.
+## 2 -- Decrypt9 (Homebrew Launcher) 
 
 
 Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul jeglicher Sorte (3DS Spiel, Flashcard, etc.) im Spieleslot um den Durchgang erfolgreich abschließen zu können. Als momentane provisorische Lösung können Benutzer, welche auf der Firmware Verion 9.2.0 oder niedriger sind und kein Steckmodul besitzen, die Datei Decrypt9WIP.3dsx in den Ordner `3ds` kopieren und ohne jeglichen Hax forfahren.
@@ -61,7 +65,7 @@ Durch einen Fehler benötigt safehax momentan ein funktionierendes Steckmodul je
 7.) Falls der Hack erfolgreich war wirst du in Decrypt9 starten
 
 
-_Weiter zum 2.1.0 ctrtransfer._
+## 3 -- Weiter zum 2.1.0 ctrtransfer
 
 
 Falls du bei dem Downgrade mit einem Nintendo 2DS oder New 3DS das WLan ausgeschaltet hattest, kannst du diese wieder aktivieren, indem du den Akku für ein paar Sekunden aus dem Gerät nimmst, bevor du das Gerät wieder startest.
@@ -132,7 +136,7 @@ Der erste Start mit 2.1.0 kann bei manchen Geräten einige Zeit länger in Anspr
 Bildschirmverfärbungen und Anzeigefehler können bei manchen Geräten auf 2.1.0 auftreten. Diese verschwinden sobald die Sicherheitskopie wieder auf das System gespielt wird.
 Setze einen New 3DS auf 2.1.0 NIEMALS in den Schlafmodus. Dies WIRD zu einem IRREPERABELEM Brick führen! Dies passiert nur, wenn du das Gerät zuklappst, während es angeschaltet ist. Dies passiert NICHT, falls das Gerät abgeschaltet ist. Du solltest den Prozess ohne Verzögerung beenden um die Gefahr eines kaputten Gerätes zu vermeiden!
 
-_Mit der arm9loaderhax-Installation fortfahren._
+## 4 -- `arm9loaderhax` Installation
 
 
 In dem letzten Schritt der Anleitung wird arm9loaderhax installiert und Luma3DS so aufgesetzt, damit es wenige Millisekunden im Hochfahren gestartet wird. Dies wird durch Benutzung des SafeA9LHInstaller von [AuroraWright](https://github.com/AuroraWright/) erledigt.
